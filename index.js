@@ -52,3 +52,12 @@ for (const mL of menuLinks){
     //Append the new element to the topMenuEl element.
     topMenuEL.appendChild(aEl);
 }
+//////////////////////////////////////////////////
+/*Part 4: Adding Interactivity
+
+With the basic structure of the page now generated purely with JavaScript, we have demonstrated the ability to manipulate the DOM in several fundamental ways.
+
+In order to continue with this project, we must first explore how to add user interaction to DOM elements, which will be covered in a future lesson. For now, save your work so that you can return to it for Part Two of this lab activity.
+
+Remember to submit the link to this part of the project to Canvas using the submission instructions at the beginning of this document.
+*/
